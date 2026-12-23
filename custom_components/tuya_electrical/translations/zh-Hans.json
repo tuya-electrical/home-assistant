@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "连接涂鸦电工",
+        "description": "只读测试版，仅接入智能电表和断路器。在智能生活或涂鸦智能 App 的「我的 → 设置 → 账号与安全」中查看用户码。",
+        "data": {
+          "user_code": "用户码"
+        }
+      },
+      "scan": {
+        "title": "扫码授权",
+        "description": "使用绑定设备的 App 扫码并确认，然后返回此页面提交。二维码过期时请重新添加集成。",
+        "data": {
+          "QR": "使用 App 扫码"
+        }
+      }
+    },
+    "error": {
+      "invalid_code": "请核对用户码和 App 授权范围。",
+      "not_confirmed": "未确认授权，请在 App 内确认后重试。",
+      "cannot_connect": "连接授权服务失败。"
+    },
+    "abort": {
+      "already_configured": "该账号已添加。",
+      "unique_id_mismatch": "请使用原账号授权。",
+      "reauth_successful": "重新授权成功。"
+    }
+  }
+}

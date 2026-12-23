@@ -1,0 +1,19 @@
+{
+  "domain": "tuya_electrical",
+  "name": "Tuya Electrical",
+  "categories": ["energy.meters_monitoring"],
+  "codeowners": [
+    "@huangrenwei79"
+  ],
+  "config_flow": true,
+  "connectivity": ["cloud"],
+  "documentation": "https://github.com/huangrenwei79/ha-tuya-electrical",
+  "integration_type": "hub",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/huangrenwei79/ha-tuya-electrical/issues",
+  "requirements": [
+    "tuya-device-sharing-sdk==0.2.15",
+    "tuya-device-handlers==2026.12.2"
+  ],
+  "version": "0.1.0b1"
+}

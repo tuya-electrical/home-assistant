@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.cache/
+.ruff_cache/
+.pytest_cache/
+*.log
+*.db*
+.venv/
+config/
+.storage/
+.env*
+secrets.yaml
+.DS_Store

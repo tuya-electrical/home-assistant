@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Tuya Electrical",
+        "description": "Read-only preview for meters and circuit breakers. In Smart Life or Tuya Smart, open Me → Settings → Account and Security to find your user code.",
+        "data": {
+          "user_code": "User code"
+        }
+      },
+      "scan": {
+        "title": "Authorize this connection",
+        "description": "Scan with the app that owns the devices. Approve in the app, then select Submit. If the QR code expires, reopen setup.",
+        "data": {
+          "QR": "Scan with your app"
+        }
+      }
+    },
+    "error": {
+      "invalid_code": "Check the user code and app authorization.",
+      "not_confirmed": "Authorization not confirmed. Scan and approve, then retry.",
+      "cannot_connect": "Unable to reach the authorization service."
+    },
+    "abort": {
+      "already_configured": "This account is already configured.",
+      "unique_id_mismatch": "Use the original account.",
+      "reauth_successful": "Reconnected."
+    }
+  }
+}

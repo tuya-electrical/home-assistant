@@ -1,0 +1,4 @@
+homeassistant==2026.12.3
+tuya-device-sharing-sdk==0.2.15
+tuya-device-handlers==2026.12.2
+ruff==0.17.8
