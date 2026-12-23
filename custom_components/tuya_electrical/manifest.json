@@ -7,10 +7,10 @@
   ],
   "config_flow": true,
   "connectivity": ["cloud"],
-  "documentation": "https://github.com/huangrenwei79/ha-tuya-electrical",
+  "documentation": "https://github.com/tuya-electrical/home-assistant",
   "integration_type": "hub",
   "iot_class": "cloud_push",
-  "issue_tracker": "https://github.com/huangrenwei79/ha-tuya-electrical/issues",
+  "issue_tracker": "https://github.com/tuya-electrical/home-assistant/issues",
   "requirements": [
     "tuya-device-sharing-sdk==0.2.15",
     "tuya-device-handlers==2026.12.2"
